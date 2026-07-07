@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "fullName": "Dev Purushothaman",
+    "email": "dev@vit.ac.in",
+    "skills": "React, Node.js, Azure, SQL",
+    "projectTitles": "CareerFolio Platform, Blood Donor Finder",
+    "projectDescriptions": "Online portfolio and career development platform for students; Android app connecting blood donors with recipients"
+  },
+  {
+    "id": "2",
+    "fullName": "Priya Sharma",
+    "email": "priya@vit.ac.in",
+    "skills": "Python, Machine Learning, Flask",
+    "projectTitles": "ML Resume Screener",
+    "projectDescriptions": "ML model to screen resumes against job descriptions"
+  }
+]
